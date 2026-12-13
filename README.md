@@ -1,34 +1,35 @@
 # VARNETIVO STUDIO
 
-Statyczna strona portfolio niezależnego studia projektowania stron internetowych.
+[Zobacz stronę studia](https://ryft19.github.io/varnetivo-studio/) · [Kontakt](mailto:varnetivo.studio@gmail.com)
 
-## Uruchomienie lokalne
+Moja strona ofertowa łączy portfolio, zakres usług, pakiety cenowe i opis współpracy. Podglądy pokazują układ stron na komputerze i telefonie.
 
-Nie wymagane są zależności ani build.
+| APEX DETAIL | FORM / 01 |
+| --- | --- |
+| [![APEX DETAIL — strona studia detailingu](https://ryft19.github.io/varnetivo-studio/assets/apex-desktop-real.png)](https://ryft19.github.io/apex-detail/) | [![FORM / 01 — strona barbershopu](https://ryft19.github.io/varnetivo-studio/assets/form01-desktop-real.png)](https://ryft19.github.io/form01-barber/) |
 
-- Otwórz `index.html` bezpośrednio w przeglądarce, albo
-- uruchom serwer: `python -m http.server 8000`
-- następnie odwiedź `http://localhost:8000`.
+## Portfolio
 
-## Publikacja
+- [APEX DETAIL](https://ryft19.github.io/apex-detail/) — sprawdź, jak rodzaj auta i dodatki wpływają na koszt usługi. [Kod](https://github.com/ryft19/apex-detail)
+- [FORM / 01](https://ryft19.github.io/form01-barber/) — wybierz usługę i porównaj czas oraz cenę wizyty. [Kod](https://github.com/ryft19/form01-barber)
 
-Wgraj zawartość całego folderu na dowolny statyczny hosting. Projekt jest przygotowany pod adres typu `https://<użytkownik>.github.io/varnetivo-studio/`. Wszystkie zasoby używają względnych ścieżek i nie wymagają zmiany po umieszczeniu w repozytorium `varnetivo-studio`.
+Obie strony to projekty demonstracyjne. Witryna studia prezentuje moją własną ofertę.
 
-## Konfiguracja
+## Podgląd lokalny
 
-### Dane kontaktowe
+Pobierz repozytorium z zasobami, zachowując strukturę katalogów. Otwórz `index.html` albo uruchom w katalogu projektu `python -m http.server 8000` i przejdź do [localhost](http://localhost:8000/). Strona nie wymaga instalacji zależności ani kompilacji.
 
-Oficjalny adres kontaktowy to `varnetivo.studio@gmail.com`.
+## Aktualizacja strony
 
-Sekcja kontaktowa i stopka używają bezpośrednich odnośników `mailto:`. Strona nie posiada formularza wysyłającego dane bez backendu — przycisk "Napisz wiadomość" otwiera aplikację pocztową użytkownika.
+1. W `index.html` zaktualizuj opis usług, ceny i zakres pakietów.
+2. Przy zmianie portfolio przygotuj aktualne zrzuty desktopowe i mobilne. Zachowaj względne ścieżki do zasobów.
+3. Sprawdź, czy oba podglądy prowadzą do odpowiednich demonstracji.
+4. Zweryfikuj adres w sekcji kontaktu i stopce. „Napisz wiadomość” otwiera program pocztowy przez `mailto`. Wiadomość wysyła użytkownik.
 
-### Nazwa i cennik
-
-Nazwę marki, slogan i teksty można zmienić w `index.html`. Ceny i zakres pakietów znajdują się w sekcji `pricing`.
+Przy publikacji na hostingu statycznym skopiuj cały projekt razem z zasobami.
 
 ## Zasoby
 
 - Fonty: Google Fonts — Inter i Space Grotesk, licencja SIL Open Font License.
 - Sygnet V, favicon i grafiki Open Graph zostały przygotowane lokalnie jako SVG.
 - Do podglądów portfolio wykorzystano rzeczywiste zrzuty stron demonstracyjnych: wersje desktopowe i mobilne zapisano lokalnie w `assets/`.
-- Linkowane projekty demonstracyjne: `https://ryft19.github.io/form01-barber/` i `https://ryft19.github.io/apex-detail/`.
