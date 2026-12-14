@@ -1,35 +1,21 @@
 # VARNETIVO STUDIO
 
-[Zobacz stronę studia](https://ryft19.github.io/varnetivo-studio/) · [Kontakt](mailto:varnetivo.studio@gmail.com)
+[Portfolio](https://ryft19.github.io/varnetivo-studio/) · [Katalog PDF](https://ryft19.github.io/varnetivo-studio/Varnetivo-Katalog.pdf) · [Useme](https://useme.com/pl/roles/contractor/varnetivo-studio,736887/)
 
-Moja strona ofertowa łączy portfolio, zakres usług, pakiety cenowe i opis współpracy. Podglądy pokazują układ stron na komputerze i telefonie.
+Grafika, materiały do druku i responsywne strony dla małych firm. Pięć demonstracji przygotowanych z użyciem AI.
 
-| APEX DETAIL | FORM / 01 |
+| Projekt | Co można sprawdzić |
 | --- | --- |
-| [![APEX DETAIL — strona studia detailingu](https://ryft19.github.io/varnetivo-studio/assets/apex-desktop-real.png)](https://ryft19.github.io/apex-detail/) | [![FORM / 01 — strona barbershopu](https://ryft19.github.io/varnetivo-studio/assets/form01-desktop-real.png)](https://ryft19.github.io/form01-barber/) |
+| [Piana](https://ryft19.github.io/varnetivo-studio/#piana) | Reklama w dwóch proporcjach i karuzela z pięciu plansz |
+| [Miękko](https://ryft19.github.io/varnetivo-studio/#miekko) | Ten sam logotyp na wizytówce i w cenniku |
+| [Forma głosu i Sploty](https://ryft19.github.io/varnetivo-studio/#plakaty) | Typografia i motywy graficzne dwóch wydarzeń |
+| [FORM / 01](https://ryft19.github.io/form01-barber/) | Czas, cena i przykładowe terminy po wyborze usługi |
+| [APEX DETAIL](https://ryft19.github.io/apex-detail/) | Wycena zależna od wybranego auta i dodatków |
 
-## Portfolio
+## Uruchomienie
 
-- [APEX DETAIL](https://ryft19.github.io/apex-detail/) — sprawdź, jak rodzaj auta i dodatki wpływają na koszt usługi. [Kod](https://github.com/ryft19/apex-detail)
-- [FORM / 01](https://ryft19.github.io/form01-barber/) — wybierz usługę i porównaj czas oraz cenę wizyty. [Kod](https://github.com/ryft19/form01-barber)
+Otwórz plik `index.html` albo uruchom `python -m http.server 8000` w katalogu projektu. Strona działa bez kompilacji.
 
-Obie strony to projekty demonstracyjne. Witryna studia prezentuje moją własną ofertę.
+Aktywne pliki to `index.html`, `css/studio.css`, `js/studio.js`, katalog `assets` oraz `Varnetivo-Katalog.pdf`. Po zmianie cennika sprawdź też kwoty w katalogu PDF. Przed publikacją przetestuj filtry, okno podglądu, linki do demonstracji, profil Useme i pobieranie PDF.
 
-## Podgląd lokalny
-
-Pobierz repozytorium z zasobami, zachowując strukturę katalogów. Otwórz `index.html` albo uruchom w katalogu projektu `python -m http.server 8000` i przejdź do [localhost](http://localhost:8000/). Strona nie wymaga instalacji zależności ani kompilacji.
-
-## Aktualizacja strony
-
-1. W `index.html` zaktualizuj opis usług, ceny i zakres pakietów.
-2. Przy zmianie portfolio przygotuj aktualne zrzuty desktopowe i mobilne. Zachowaj względne ścieżki do zasobów.
-3. Sprawdź, czy oba podglądy prowadzą do odpowiednich demonstracji.
-4. Zweryfikuj adres w sekcji kontaktu i stopce. „Napisz wiadomość” otwiera program pocztowy przez `mailto`. Wiadomość wysyła użytkownik.
-
-Przy publikacji na hostingu statycznym skopiuj cały projekt razem z zasobami.
-
-## Zasoby
-
-- Fonty: Google Fonts — Inter i Space Grotesk, licencja SIL Open Font License.
-- Sygnet V, favicon i grafiki Open Graph zostały przygotowane lokalnie jako SVG.
-- Do podglądów portfolio wykorzystano rzeczywiste zrzuty stron demonstracyjnych: wersje desktopowe i mobilne zapisano lokalnie w `assets/`.
+Krój Space Grotesk jest przechowywany lokalnie na [licencji OFL](assets/OFL-SpaceGrotesk.txt). Podglądy WWW pochodzą ze stron demonstracyjnych studia.
