@@ -2,7 +2,7 @@
 
 [Portfolio](https://ryft19.github.io/varnetivo-studio/) · [Katalog PDF](https://ryft19.github.io/varnetivo-studio/Varnetivo-Katalog.pdf) · [Useme](https://useme.com/pl/roles/contractor/varnetivo-studio,736887/)
 
-Grafika, materiały do druku i responsywne strony dla małych firm. Pięć demonstracji przygotowanych z użyciem AI.
+Grafika, materiały do druku i responsywne strony dla małych firm. W portfolio znajdziesz pięć projektów demonstracyjnych.
 
 | Projekt | Co można sprawdzić |
 | --- | --- |

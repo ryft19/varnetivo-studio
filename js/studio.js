@@ -38,7 +38,7 @@ if (dialog.showModal) {
       img.src='assets/'+name+'.webp'; img.alt=alt; gallery.append(img);
     }
     const note=document.createElement('p');
-    note.textContent='Projekt demonstracyjny przygotowany z użyciem AI.';
+    note.textContent='Projekt demonstracyjny VARNETIVO STUDIO.';
     gallery.append(note);
     dialog.showModal();
     dialog.scrollTop=0;
